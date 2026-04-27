@@ -1,0 +1,31 @@
+@MylibraryApiHostAddress = http://localhost:5223
+@BookId = 00000000-0000-0000-0000-000000000001
+
+### 1) POST - Crear libro
+POST {{MylibraryApiHostAddress}}/api/books
+Content-Type: application/json
+
+{
+	"title": "Clean Code",
+	"author": "Robert C. Martin"
+}
+
+### 2) GET - Listar todos
+GET {{MylibraryApiHostAddress}}/api/books
+Accept: application/json
+
+### 3) GET con filtro - Por autor o titulo
+GET {{MylibraryApiHostAddress}}/api/books/filter?author=martin&title=clean
+Accept: application/json
+
+### 4) PUT - Actualizar por id (reemplaza @BookId por un id real)
+PUT {{MylibraryApiHostAddress}}/api/books/{{BookId}}
+Content-Type: application/json
+
+{
+	"title": "Clean Code (Updated)",
+	"author": "Robert Martin"
+}
+
+### 5) DELETE - Eliminar por id (reemplaza @BookId por un id real)
+DELETE {{MylibraryApiHostAddress}}/api/books/{{BookId}}

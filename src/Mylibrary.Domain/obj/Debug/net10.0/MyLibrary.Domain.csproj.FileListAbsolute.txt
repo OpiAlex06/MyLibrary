@@ -1,0 +1,11 @@
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\bin\Debug\net10.0\MyLibrary.Domain.deps.json
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\bin\Debug\net10.0\MyLibrary.Domain.dll
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\bin\Debug\net10.0\MyLibrary.Domain.pdb
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.dll
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\refint\MyLibrary.Domain.dll
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.pdb
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\ref\MyLibrary.Domain.dll
