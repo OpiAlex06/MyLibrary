@@ -4,7 +4,9 @@ using MyLibrary.Domain.Entities;
 
 namespace MyLibrary.Application.Services;
 
-public class BooksService
+// BooksService ahora "implementa" la interfaz IBooksService.
+// Eso significa que promete tener todos los métodos que la interfaz define.
+public class BooksService : IBooksService
 {
     private readonly List<Book> _books;
 

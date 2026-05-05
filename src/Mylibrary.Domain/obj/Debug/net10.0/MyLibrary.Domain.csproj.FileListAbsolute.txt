@@ -9,3 +9,4 @@ C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary
 C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\refint\MyLibrary.Domain.dll
 C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.pdb
 C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\ref\MyLibrary.Domain.dll
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.Domain\obj\Debug\net10.0\MyLibrary.Domain.sourcelink.json

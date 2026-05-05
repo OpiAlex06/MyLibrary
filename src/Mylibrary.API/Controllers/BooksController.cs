@@ -8,9 +8,12 @@ namespace MyLibrary.API.Controllers
     [ApiController]
     public class BooksController : ControllerBase
     {
-        private readonly BooksService _booksService;
+        // Usamos la interfaz IBooksService en lugar de la clase BooksService directamente.
+        // Así el controlador no depende de una implementación específica (IoC / DIP de SOLID).
+        private readonly IBooksService _booksService;
 
-        public BooksController(BooksService booksService)
+        // .NET automáticamente nos entrega aquí lo que registramos en Program.cs (Inyección de Dependencias).
+        public BooksController(IBooksService booksService)
         {
             _booksService = booksService;
         }

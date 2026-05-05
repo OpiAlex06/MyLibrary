@@ -38,3 +38,4 @@ C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.API\obj\Debug\net10.0\refint\MyLib
 C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.API\obj\Debug\net10.0\MyLibrary.API.pdb
 C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.API\obj\Debug\net10.0\MyLibrary.API.genruntimeconfig.cache
 C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.API\obj\Debug\net10.0\ref\MyLibrary.API.dll
+C:\Users\ASUS\Desktop\MyLibrery\src\MyLibrary.API\obj\Debug\net10.0\MyLibrary.API.sourcelink.json

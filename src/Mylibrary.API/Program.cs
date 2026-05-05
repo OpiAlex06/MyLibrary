@@ -5,7 +5,9 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddControllers();
-builder.Services.AddSingleton<BooksService>();
+// Le decimos a .NET: "cuando alguien pida un IBooksService, dale un BooksService".
+// Singleton significa que se crea una sola instancia para toda la aplicación.
+builder.Services.AddSingleton<IBooksService, BooksService>();
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
